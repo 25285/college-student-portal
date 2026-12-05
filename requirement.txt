@@ -1,4 +1,1 @@
-flask
-pandas
-requests
-gunicorn
+-r requirements.txt
